@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi, I'm Ilham Sandri Koto 👋</h1>
-  <h3>AI-Native Full-Stack Product Engineer • Next.js & TypeScript Builder</h3>
+  <h3>AI-Native Full-Stack Product Engineer • Next.js & TypeScript Builder • Rapid AI MVP Builder</h3>
   <p>
     Building and shipping production-ready AI, SaaS, and cross-border e-commerce web applications from Indonesia (UTC+7).<br />
     3+ years of enterprise banking IT foundations • 7 live products shipped in 2026.
