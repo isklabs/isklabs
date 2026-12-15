@@ -8,6 +8,7 @@
 
   <p>
     <a href="https://isklabs-portfolio.vercel.app"><strong>🌐 Portfolio</strong></a> •
+     <a href="https://isklabs-portfolio.vercel.app/resume"><strong>📄 Resume</strong></a> •
     <a href="mailto:ilham@teknohere.com"><strong>✉️ ilham@teknohere.com</strong></a> •
     <a href="https://id.linkedin.com/in/ilhamsk"><strong>💼 LinkedIn</strong></a>
   </p>
