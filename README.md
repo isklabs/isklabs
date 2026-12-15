@@ -27,13 +27,13 @@ All private repositories below represent live, full-stack production systems arc
 
 | Product | Description & Engineering Highlights | Core Tech Stack |
 | :--- | :--- | :--- |
-| **[AnonClip](https://anonclip.com)**<br>*(AI Video Studio)* | Multi-model AI video generation pipeline for faceless channels with dynamic model routing (`Kling 1.5 Pro`, `Wan`, `Seedance`, `LTX-Video`), automated fallback queues, `Claude` script humanizer, `FFmpeg` audio ducking & word-timed captions, credit ledger, and `Paddle` billing. | `Next.js` `TypeScript` `Supabase` `fal.ai` `OpenRouter` `FFmpeg` `Paddle` |
-| **[PublishEngine](https://publishengine.app)**<br>*(AI Publishing SaaS)* | 9-step nonfiction book creation workspace featuring niche keyword intelligence, AI interview drafting, encrypted server-side BYOK (Bring Your Own Key) management, and automated `EPUB` / `DOCX` / `PDF` export engines. | `Next.js` `TypeScript` `Tailwind` `Supabase` `OpenRouter` `Paddle` |
+| **[AnonClip](https://anonclip.com)**<br>*(Short-Form Video Editor &amp; Post-Production Workflow)* | Multi-model AI video generation pipeline for faceless channels with dynamic model routing (`Kling 1.5 Pro`, `Wan`, `Seedance`, `LTX-Video`), automated fallback queues, `Claude` script humanizer, `FFmpeg` audio ducking & word-timed captions, credit ledger, and `Paddle` billing. | `Next.js` `TypeScript` `Supabase` `fal.ai` `Vercel AI Gateway` `FFmpeg` `Paddle` |
+| **[PublishEngine](https://publishengine.app)**<br>*(AI Publishing SaaS)* | 9-step nonfiction book creation workspace featuring niche keyword intelligence, AI interview drafting, encrypted server-side BYOK (Bring Your Own Key) management, and automated `EPUB` / `DOCX` / `PDF` export engines. | `Next.js` `TypeScript` `Tailwind` `Supabase` `Vercel AI Gateway` `OpenRouter` `Paddle` |
 | **[Teknohere](https://teknohere.com)**<br>*(Tech Media & Affiliate)* | Full architectural migration of a 700+ article tech publication from legacy WordPress to Next.js App Router, featuring an AI content studio, automated product curation, and optimized Core Web Vitals. | `Next.js` `TypeScript` `Neon Postgres` `Vercel Blob` `Vercel AI SDK` |
-| **[TinyTale Toys](https://tinytaletoys.com)**<br>*(US D2C E-Commerce)* | Cross-border kids toy storefront shipping from US warehouses with an automated AliExpress US-warehouse importer, landed-cost pricing calculator, and USD checkout. | `Next.js 15` `TypeScript` `Prisma` `Postgres` `Xendit USD` `Resend` |
-| **TradeDesk**<br>*(FinTech Super-App)* | Multi-market trading platform covering Indonesian (IDX) and US equities with real-time watchlists, custom wave indicators, sentiment-analyzed news feed, and portfolio analytics. | `Next.js` `TypeScript` `Tailwind CSS` `Market Data APIs` |
-| **Kancil Quest**<br>*(Gamified EdTech)* | Interactive learning SaaS for students (Grades P1–P9) mastering Singapore Math, GAT logic, Science, English, and Chinese for ASEAN Scholarship preparation. | `Next.js` `TypeScript` `PostgreSQL` `Gamification Engine` |
-| **AppForge AI**<br>*(No-Code App Builder)* | Multi-tenant AI mobile and web app builder SaaS generating React Native / Expo apps with integrated monetization modules and subscription billing. | `Next.js` `TypeScript` `Neon` `Drizzle ORM` `Expo` `Paddle` |
+| **[TinyTale Toys](https://tinytaletoys.com)**<br>*(US D2C E-Commerce)* | Cross-border kids toy storefront shipping from US warehouses with an automated AliExpress US-warehouse importer, landed-cost pricing calculator, and USD checkout. | `Next.js 15` `TypeScript` `Prisma` `Postgres` `PayPal` `Resend` |
+| **[TradeDesk](https://tradedesk-app-nine.vercel.app)**<br>*(FinTech Super-App)* | Multi-market trading platform covering Indonesian (IDX) and US equities with real-time watchlists, custom wave indicators, sentiment-analyzed news feed, and portfolio analytics. | `Next.js` `TypeScript` `Tailwind CSS` `Market Data APIs` |
+| **[Kancil Quest](https://kancil-quest.vercel.app)**<br>*(Gamified EdTech)* | Interactive learning SaaS for students (Grades P1–P9) mastering Singapore Math, GAT logic, Science, English, and Chinese for ASEAN Scholarship preparation (Cambridge Curriculum). | `Next.js` `TypeScript` `PostgreSQL` `Gamification Engine` |
+| **[AppForge AI](https://appforge-ai-mocha.vercel.app)**<br>*(No-Code App Builder)* | Multi-tenant AI mobile and web app builder SaaS generating React Native / Expo apps with integrated monetization modules and subscription billing. | `Next.js` `TypeScript` `Neon` `Drizzle ORM` `Expo` `Paddle` |
 
 ---
 
@@ -77,7 +77,7 @@ All private repositories below represent live, full-stack production systems arc
 * **Frontend & Full-Stack:** Next.js (App Router), React, TypeScript, Node.js, Tailwind CSS, REST APIs
 * **AI & Media Orchestration:** Vercel AI SDK, Vercel AI Gateway, Multi-Model Routing (Claude, DeepSeek, Gemini, Kling, Wan, Seedance), FFmpeg, n8n, AI-Native Workflows (Devin AI, Cline)
 * **Databases & ORMs:** PostgreSQL (Neon, Supabase), Prisma, Drizzle ORM, Vercel Blob
-* **Payments & Commerce:** Paddle Billing (Merchant of Record), Stripe, Xendit, Technical SEO & Core Web Vitals
+* **Payments & Commerce:** Paddle Billing (Merchant of Record), PayPal, Xendit, Technical SEO & Core Web Vitals
 
 ---
 
