@@ -3,7 +3,7 @@
   <h3>AI-Native Full-Stack Product Engineer • Next.js & TypeScript Builder • Rapid AI MVP Builder</h3>
   <p>
     Building and shipping production-ready AI, SaaS, and open-source network tooling from Indonesia (UTC+7).<br />
-    3+ years of enterprise banking IT foundations • 8 shipped products in 2026 (7 live SaaS + open-source NetPulse).
+    3+ years of enterprise banking IT foundations • 8 shipped products in 2026 (7 live products + open-source NetPulse).
   </p>
 
   <p>
@@ -23,7 +23,7 @@
 
 ### 🚀 Featured Production Products (2026)
 
-Seven live, full-stack production SaaS systems plus open-source NetPulse Telemetry — all architected, built, and deployed end-to-end (the SaaS repositories are private; NetPulse is MIT-licensed on GitHub):
+Seven live, full-stack production web products (SaaS, e-commerce, media, fintech and EdTech) plus open-source NetPulse Telemetry — all architected, built, and deployed end-to-end (the commercial product repos are private; NetPulse is MIT-licensed on GitHub):
 
 | Product | Description & Engineering Highlights | Core Tech Stack |
 | :--- | :--- | :--- |
@@ -99,7 +99,7 @@ Seven live, full-stack production SaaS systems plus open-source NetPulse Telemet
 
 ### 💼 Background & Experience
 
-* **2026 — Present:** Founder & Lead Product Engineer at **ISK Labs** (Shipped 8 products: 7 live Next.js & AI SaaS plus open-source NetPulse Telemetry).
+* **2026 — Present:** Founder & Lead Product Engineer at **ISK Labs** (Shipped 8 products: 7 live Next.js products across SaaS, e-commerce, media, fintech and EdTech, plus open-source NetPulse Telemetry).
 * **2015 — 2025:** Independent Cross-Border E-Commerce & Export Operator (`globalfajar.com` & US DTC stores — built high-converting funnels, analytics trackers, and global fulfillment workflows).
 * **2012 — 2015:** Enterprise IT & Software Developer at **PT Lawencon Internasional** (Delivered internal web & enterprise systems for CIMB Niaga, Bank Mandiri, Bank Bukopin, and Jatis Solution).
 * **2007 — 2011:** B.Sc. in Computer Science (S1), **Universitas Gunadarma**.
