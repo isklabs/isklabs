@@ -2,8 +2,8 @@
   <h1>Hi, I'm Ilham Sandri Koto 👋</h1>
   <h3>AI-Native Full-Stack Product Engineer • Next.js & TypeScript Builder • Rapid AI MVP Builder</h3>
   <p>
-    Building and shipping production-ready AI, SaaS, and cross-border e-commerce web applications from Indonesia (UTC+7).<br />
-    3+ years of enterprise banking IT foundations • 7 live products shipped in 2026.
+    Building and shipping production-ready AI, SaaS, and open-source network tooling from Indonesia (UTC+7).<br />
+    3+ years of enterprise banking IT foundations • 8 shipped products in 2026 (7 live SaaS + open-source NetPulse).
   </p>
 
   <p>
@@ -23,7 +23,7 @@
 
 ### 🚀 Featured Production Products (2026)
 
-All private repositories below represent live, full-stack production systems architected, built, and deployed end-to-end:
+Seven live, full-stack production SaaS systems plus open-source NetPulse Telemetry — all architected, built, and deployed end-to-end (the SaaS repositories are private; NetPulse is MIT-licensed on GitHub):
 
 | Product | Description & Engineering Highlights | Core Tech Stack |
 | :--- | :--- | :--- |
@@ -34,6 +34,7 @@ All private repositories below represent live, full-stack production systems arc
 | **[TradeDesk](https://tradedesk-app-nine.vercel.app)**<br>*(FinTech Super-App)* | Multi-market trading platform covering Indonesian (IDX) and US equities with real-time watchlists, custom wave indicators, sentiment-analyzed news feed, and portfolio analytics. | `Next.js` `TypeScript` `Tailwind CSS` `Market Data APIs` |
 | **[Kancil Quest](https://kancil-quest.vercel.app)**<br>*(Gamified EdTech)* | Interactive learning SaaS for students (Grades P1–P9) mastering Singapore Math, GAT logic, Science, English, and Chinese for ASEAN Scholarship preparation (Cambridge Curriculum). | `Next.js` `TypeScript` `PostgreSQL` `Gamification Engine` |
 | **[AppForge AI](https://appforge-ai-mocha.vercel.app)**<br>*(No-Code App Builder)* | Multi-tenant AI mobile and web app builder SaaS generating React Native / Expo apps with integrated monetization modules and subscription billing. | `Next.js` `TypeScript` `Neon` `Drizzle ORM` `Expo` `Paddle` |
+| **[NetPulse Telemetry](https://netpulse-two-lovat.vercel.app/)** · [GitHub](https://github.com/isklabs/netpulse)<br>*(Open-Source Wi-Fi Analyzer &amp; Network Diagnostics)* | Local-first Wi-Fi analyzer, channel optimizer, path/DNS/bufferbloat diagnostics, SSE walk-test heatmap and router guide. Strict CSP/loopback security, bounded atomic JSON persistence with memory fallback, offline-first PWA, forced synthetic public demo, and 123 Vitest tests + Playwright E2E (`MIT`). | `Next.js 15` `TypeScript` `Tailwind CSS` `Node.js` `SSE` `PWA` `Playwright` `Vitest` |
 
 ---
 
@@ -68,6 +69,20 @@ All private repositories below represent live, full-stack production systems arc
       </a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="center">
+      <strong>NetPulse Telemetry (open source · live demo)</strong><br />
+      <a href="https://netpulse-two-lovat.vercel.app/">
+        <img src="https://api.microlink.io/?url=https%3A%2F%2Fnetpulse-two-lovat.vercel.app%2F&screenshot=true&meta=false&embed=screenshot.url" alt="NetPulse Telemetry Preview" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <strong>NetPulse Telemetry (live dashboard demo)</strong><br />
+      <a href="https://netpulse-two-lovat.vercel.app/demo">
+        <img src="https://api.microlink.io/?url=https%3A%2F%2Fnetpulse-two-lovat.vercel.app%2Fdemo&screenshot=true&meta=false&embed=screenshot.url" alt="NetPulse Telemetry Demo Preview" width="100%" />
+      </a>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -78,12 +93,13 @@ All private repositories below represent live, full-stack production systems arc
 * **AI & Media Orchestration:** Vercel AI SDK, Vercel AI Gateway, Multi-Model Routing (Claude, DeepSeek, Gemini, Kling, Wan, Seedance), FFmpeg, n8n, AI-Native Workflows (Devin AI, Cline)
 * **Databases & ORMs:** PostgreSQL (Neon, Supabase), Prisma, Drizzle ORM, Vercel Blob
 * **Payments & Commerce:** Paddle Billing (Merchant of Record), PayPal, Xendit, Technical SEO & Core Web Vitals
+* **Testing, Security & Delivery:** Vitest, Playwright, SSE, PWA / offline-first service workers, strict CSP & security headers, loopback-hardened local APIs
 
 ---
 
 ### 💼 Background & Experience
 
-* **2026 — Present:** Founder & Lead Product Engineer at **ISK Labs** (Shipped 7 live Next.js & AI SaaS products).
+* **2026 — Present:** Founder & Lead Product Engineer at **ISK Labs** (Shipped 8 products: 7 live Next.js & AI SaaS plus open-source NetPulse Telemetry).
 * **2015 — 2025:** Independent Cross-Border E-Commerce & Export Operator (`globalfajar.com` & US DTC stores — built high-converting funnels, analytics trackers, and global fulfillment workflows).
 * **2012 — 2015:** Enterprise IT & Software Developer at **PT Lawencon Internasional** (Delivered internal web & enterprise systems for CIMB Niaga, Bank Mandiri, Bank Bukopin, and Jatis Solution).
 * **2007 — 2011:** B.Sc. in Computer Science (S1), **Universitas Gunadarma**.
