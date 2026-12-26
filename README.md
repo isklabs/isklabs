@@ -45,13 +45,13 @@ Seven live, full-stack production web products (SaaS, e-commerce, media, fintech
     <td width="50%" align="center">
       <strong>AnonClip (anonclip.com)</strong><br />
       <a href="https://anonclip.com">
-        <img src="https://api.microlink.io/?url=https%3A%2F%2Fanonclip.com&screenshot=true&meta=false&embed=screenshot.url" alt="AnonClip Preview" width="100%" />
+        <img src="previews/anonclip.png" alt="AnonClip Preview" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
       <strong>PublishEngine (publishengine.app)</strong><br />
       <a href="https://publishengine.app">
-        <img src="https://api.microlink.io/?url=https%3A%2F%2Fpublishengine.app&screenshot=true&meta=false&embed=screenshot.url" alt="PublishEngine Preview" width="100%" />
+        <img src="previews/publishengine.png" alt="PublishEngine Preview" width="100%" />
       </a>
     </td>
   </tr>
@@ -59,13 +59,13 @@ Seven live, full-stack production web products (SaaS, e-commerce, media, fintech
     <td width="50%" align="center">
       <strong>Teknohere (teknohere.com)</strong><br />
       <a href="https://teknohere.com">
-        <img src="https://api.microlink.io/?url=https%3A%2F%2Fteknohere.com&screenshot=true&meta=false&embed=screenshot.url" alt="Teknohere Preview" width="100%" />
+        <img src="previews/teknohere.png" alt="Teknohere Preview" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
       <strong>TinyTale Toys (tinytaletoys.com)</strong><br />
       <a href="https://tinytaletoys.com">
-        <img src="https://api.microlink.io/?url=https%3A%2F%2Ftinytaletoys.com&screenshot=true&meta=false&embed=screenshot.url" alt="TinyTale Toys Preview" width="100%" />
+        <img src="previews/tinytaletoys.png" alt="TinyTale Toys Preview" width="100%" />
       </a>
     </td>
   </tr>
@@ -73,13 +73,13 @@ Seven live, full-stack production web products (SaaS, e-commerce, media, fintech
     <td width="50%" align="center">
       <strong>NetPulse Telemetry (open source · live demo)</strong><br />
       <a href="https://netpulse-two-lovat.vercel.app/">
-        <img src="https://api.microlink.io/?url=https%3A%2F%2Fnetpulse-two-lovat.vercel.app%2F&screenshot=true&meta=false&embed=screenshot.url" alt="NetPulse Telemetry Preview" width="100%" />
+        <img src="previews/netpulse-root.png" alt="NetPulse Telemetry Preview" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
       <strong>NetPulse Telemetry (live dashboard demo)</strong><br />
       <a href="https://netpulse-two-lovat.vercel.app/demo">
-        <img src="https://api.microlink.io/?url=https%3A%2F%2Fnetpulse-two-lovat.vercel.app%2Fdemo&screenshot=true&meta=false&embed=screenshot.url" alt="NetPulse Telemetry Demo Preview" width="100%" />
+        <img src="previews/netpulse-demo.png" alt="NetPulse Telemetry Demo Preview" width="100%" />
       </a>
     </td>
   </tr>
