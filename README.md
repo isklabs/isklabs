@@ -38,6 +38,12 @@ Seven live, full-stack production web products (SaaS, e-commerce, media, fintech
 
 ---
 
+### 🧩 Open-Source Developer Tooling
+
+* **[neon-vercel-cost-guard](https://github.com/isklabs/neon-vercel-cost-guard)** (`MIT` · `v1.0.0`) — Preventive AI agent skill (`SKILL.md`) & production engineering playbook to stop Neon Postgres quota exhaustion (`SQLSTATE 53000` / `HTTP 402`) and runaway Vercel billing (Fluid CPU, ISR Writes, Build Minutes, Fast Origin Transfer). Includes drop-in strict TypeScript quota circuit breaker, `vercel.json` build-skip script, Vitest architecture guardrails, and a Supabase adaptation guide.
+
+---
+
 ### 📸 Visual Previews
 
 <table>
